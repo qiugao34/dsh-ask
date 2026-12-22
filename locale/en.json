@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ask another conversation",
+    "description": "Lets you—or the model in one conversation—ask a question in another DSH conversation and get the other model's reply. The question arrives there as an ordinary user message without revealing who asked, and waits in line when that conversation is busy."
+  }
+}

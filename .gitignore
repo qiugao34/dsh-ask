@@ -1,0 +1,9 @@
+# Local validation artifacts: real transcripts, screenshots, test reports.
+docs/
+
+# Dependencies, logs and local secrets.
+node_modules/
+*.log
+.env
+.env.*
+*.tgz
